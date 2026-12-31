@@ -76,7 +76,6 @@ Each independent lab provides a numbered requirement file and corresponding solu
 
 ## Study notes and resources
 
-- [DP-800 certification — Notion study page](https://app.notion.com/p/43150916cf898115bfa1d4d4721134a0?pvs=204)
 - [DP-800 Review Cheat Sheets — Notion](https://app.notion.com/p/43650916cf8981fe9d9ce88adf1e27c5?pvs=204)
 - [Repository cheat sheets](dp800-labs/cheatsheets/README.md)
 - [Repository flashcards](dp800-labs/flashcards/README.md)
