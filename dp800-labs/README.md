@@ -39,7 +39,7 @@ Then open [`00-setup/README.md`](00-setup/README.md) and do the baseline. The [s
 Conventions, so you never have to choose:
 - Query labs use **AdventureWorks2022**; labs that build objects use **Dp800Lab** (each file says which).
 - Commit straight to `main` until M6. From M6 on, every change goes through a PR (that's part of the lab).
-- Modules M4-03, M7-02, M8, M9 and M10 run on Azure SQL Database. Use the free-tier database allowance if eligible. Azure OpenAI inference, Elastic Jobs, Container Apps, Functions, registry and monitoring services have their own pricing and allowances. [Azure SQL Database free tier](https://learn.microsoft.com/azure/azure-sql/database/free-tier)
+- Modules M4-03 and M7-02 use Azure SQL services for the identity, audit and deployment exercises. For M8–M10 choose [Azure SQL with Azure OpenAI or local SQL Server with Gemini](08-models-embeddings/README.md). Both follow the same lab requirements. Azure SQL free-tier allowances are separate from model inference and other services. [Azure SQL Database free tier](https://learn.microsoft.com/azure/azure-sql/database/free-tier)
 
 ## Modules
 
