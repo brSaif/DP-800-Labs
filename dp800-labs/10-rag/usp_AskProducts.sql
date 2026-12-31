@@ -8,7 +8,8 @@
 
 -- Initial Setup
 -- End-to-end RAG in T-SQL
--- Azure SQL dp800-ai after M8-01 and M8-02; chat deployment supports structured output.
+-- Azure SQL dp800-ai or local SQL Server Dp800AiLocal after M8-01 and M8-02; choose the matching
+-- chat endpoint and model supporting structured output.
 -- Tasks 1–4 build one procedure definition. Execute the complete definition together before Task 5.
 
 -- Task 1 - Define the question and retrieval contract
@@ -28,7 +29,9 @@
 -- Record verification results here.
 
 -- Task 3 - Invoke the chat endpoint
--- POST the payload to dp800-chat using managed-identity credential and sp_invoke_external_rest_endpoint.
+-- POST the payload using sp_invoke_external_rest_endpoint. For Azure use dp800-chat and its managed
+-- identity credential. For local SQL Server use Gemini's OpenAI-compatible chat endpoint, an API-key
+-- credential and a model ID in the JSON payload.
 -- Capture the response and reject nonzero status.
 
 
