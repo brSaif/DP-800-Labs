@@ -5,7 +5,7 @@
 
 -- Initial Setup
 -- Hybrid search with reciprocal rank fusion
--- Azure SQL dp800-ai after M8-02 and M9-01.
+-- Azure SQL dp800-ai or local SQL Server Dp800AiLocal after M8-02 and M9-01.
 -- Run tasks in order. Keep supporting queries and observed results under each task.
 
 -- Task 1 - Implement hybrid search procedure

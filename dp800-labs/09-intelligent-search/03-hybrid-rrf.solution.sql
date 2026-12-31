@@ -4,7 +4,7 @@
 -- Task 2 - Compare the retrieval channels
 
 -- Initial Setup
--- M9-03 solution. Azure SQL dp800-ai, after M8 embeddings and M9-01 full-text indexing.
+-- M9-03 shared solution. Azure SQL dp800-ai or local Dp800AiLocal after M8 and M9-01.
 -- The optional second parameter accepts an explicit CONTAINS expression.
 -- With no override, FREETEXTTABLE uses the natural-language question.
 

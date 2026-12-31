@@ -9,6 +9,9 @@
 -- Uses the current Azure SQL DiskANN syntax. SQL Server 2025 preview builds or
 -- older indexes can require TOP_N and may restrict DML. Latest Azure SQL indexes support
 -- DML and iterative filtering. See https://learn.microsoft.com/sql/t-sql/functions/vector-search-transact-sql
+SET ANSI_NULLS, ANSI_PADDING, ANSI_WARNINGS, ARITHABORT, CONCAT_NULL_YIELDS_NULL, QUOTED_IDENTIFIER ON;
+SET NUMERIC_ROUNDABORT OFF;
+GO
 
 -- Task 1 - Inspect and normalize a vector
 DECLARE @Example vector(1536) = AI_GENERATE_EMBEDDINGS(N'waterproof saddle bag' USE MODEL Dp800Embeddings);

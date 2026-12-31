@@ -4,7 +4,7 @@
 -- Task 2 - Run catalog search reports
 
 -- Initial Setup
--- M9-01 solution. Azure SQL dp800-ai, after M8-02 creates sales.Product.
+-- M9-01 shared solution. Connect to dp800-ai or Dp800AiLocal after M8-02 creates sales.Product.
 
 -- Task 1 - Create full-text index
 CREATE FULLTEXT CATALOG Dp800Catalog AS DEFAULT;

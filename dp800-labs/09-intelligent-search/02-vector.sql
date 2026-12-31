@@ -6,7 +6,9 @@
 
 -- Initial Setup
 -- Exact and approximate vector search
--- Azure SQL dp800-ai after M8-01 and M8-02; current vector index support.
+-- Azure SQL dp800-ai or local SQL Server Dp800AiLocal after M8-01 and M8-02.
+-- Local SQL Server 2025: enable preview features, use the local solution and stop the refresh job
+-- before creating the earlier read-only vector index. Ensure all product vectors are refreshed.
 -- Run tasks in order. Keep supporting queries and observed results under each task.
 
 -- Task 1 - Inspect and normalize a vector

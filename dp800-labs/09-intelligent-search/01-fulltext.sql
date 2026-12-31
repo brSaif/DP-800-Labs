@@ -5,7 +5,7 @@
 
 -- Initial Setup
 -- Full-text search
--- Azure SQL dp800-ai after M8-02.
+-- Azure SQL dp800-ai or local SQL Server Dp800AiLocal after M8-02, with full-text search installed.
 -- Run tasks in order. Keep supporting queries and observed results under each task.
 
 -- Task 1 - Create full-text index
