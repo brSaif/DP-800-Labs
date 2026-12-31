@@ -4,9 +4,9 @@ GO
  SELECT COUNT(*) AS TotalReviews FROM dbo.ProductReview;
  GO
 
-  -- Create a database master key if one doesn't exist
+  -- Create a database master key if one doesn't exist (SQLCMD mode; supply LabMasterKeyPassword securely at runtime).
  IF NOT EXISTS (SELECT * FROM sys.symmetric_keys WHERE name = '##MS_DatabaseMasterKey##')
-     CREATE MASTER KEY ENCRYPTION BY PASSWORD = '\_ZsAsFtag\~50Fj!13c}';
+     CREATE MASTER KEY ENCRYPTION BY PASSWORD = '$(LabMasterKeyPassword)';
  GO
 
 -- CREATE DATABASE SCOPED CREDENTIAL [https://api.openai.com]
