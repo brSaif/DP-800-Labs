@@ -5,7 +5,7 @@
 
 -- Initial Setup
 -- Keeping embeddings fresh
--- Azure SQL dp800-ai after M8-02.
+-- Azure SQL dp800-ai or local SQL Server Dp800AiLocal after M8-02.
 -- Run tasks in order. Keep supporting queries and observed results under each task.
 
 -- Task 1 - Implement embedding refresh
@@ -14,6 +14,8 @@
 -- missing vectors outside the edit transaction in bounded batches, preserve newer concurrent edits,
 -- retry failures, and configure a five-minute schedule with least privilege. Update one product
 -- description, report pending immediately and refreshed after the scheduled run.
+-- Use Azure Elastic Jobs for Azure SQL or SQL Server Agent for the local instance.
+-- Complete refresh before creating a legacy vector index in M9-02.
 
 
 -- Record verification results here.

@@ -4,8 +4,8 @@
 -- Task 2 - Compare change mechanisms
 
 -- Initial Setup
--- M8-03 solution. Azure SQL dp800-ai, after the M8-02 product load.
--- The trigger invalidates changed source text. An Azure Elastic Jobs schedule
+-- M8-03 shared solution. Azure SQL dp800-ai or local Dp800AiLocal after M8-02.
+-- The trigger invalidates changed source text. A five-minute refresh schedule
 -- refreshes pending rows. Model calls stay outside the original edit transaction.
 
 -- Task 1 - Implement embedding refresh
@@ -57,6 +57,8 @@ GO
 
 /*
 Scheduling on Azure SQL Database:
+For local SQL Server, skip the Azure steps and follow 03-maintenance.local-agent.sql
+after running this file. The demo below creates a pending vector for that job to refresh.
 1. Provision an Elastic Job agent with a separate job database and a user-assigned
    identity. Add dp800-ai as a database target in a target group (Dp800Targets).
 2. As Azure SQL admin in dp800-ai:

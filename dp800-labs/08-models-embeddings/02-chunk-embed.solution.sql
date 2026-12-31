@@ -5,8 +5,8 @@
 -- Task 3 - Create and embed document chunks
 
 -- Initial Setup
--- M8-02 solution. Connect to dp800-ai after 01-external-model.solution.sql.
--- This Azure fixture is independent of the local Dp800Lab sales schema.
+-- M8-02 shared solution. Connect to dp800-ai (Azure) or Dp800AiLocal (SQL Server)
+-- after the selected M8-01 solution. This AI fixture is independent of Dp800Lab.
 
 -- Task 1 - Create product fixture and embedding column
 IF SCHEMA_ID(N'sales') IS NULL EXEC(N'CREATE SCHEMA sales AUTHORIZATION dbo;');

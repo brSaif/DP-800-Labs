@@ -1,6 +1,6 @@
 -- Table of contents
 -- Initial Setup
--- Task 1 - Deploy models and grant identity access
+-- Task 1 - Configure model access
 -- Task 2 - Register the model
 -- Task 3 - Verify embeddings
 -- Task 4 - Evaluate model suitability
@@ -8,7 +8,7 @@
 -- Initial Setup
 -- M8-01 solution. Connect directly to the Azure SQL database dp800-ai.
 
--- Task 1 - Deploy models and grant identity access
+-- Task 1 - Configure model access
 -- In Azure AI Foundry, deploy text-embedding-3-small as dp800-embeddings and
 -- a supported structured-output chat model such as gpt-4.1-mini as dp800-chat.
 -- Enable the Azure SQL logical server's managed identity and grant it

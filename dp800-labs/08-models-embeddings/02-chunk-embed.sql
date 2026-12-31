@@ -6,7 +6,7 @@
 
 -- Initial Setup
 -- Product and document embeddings
--- Azure SQL dp800-ai after M8-01.
+-- Azure SQL dp800-ai or local SQL Server Dp800AiLocal after the selected M8-01 solution.
 -- Run tasks in order. Keep supporting queries and observed results under each task.
 
 -- Task 1 - Create product fixture and embedding column
