@@ -1,0 +1,7 @@
+.env
+bin/
+obj/
+*.user
+backups/*.bak
+.vs/
+.idea/
